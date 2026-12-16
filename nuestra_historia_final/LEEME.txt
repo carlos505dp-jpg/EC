@@ -1,0 +1,26 @@
+NUESTRA HISTORIA - CARLOS & ESTHER
+
+Para abrir la página:
+1. Descomprime el archivo ZIP completo.
+2. Abre la carpeta nuestra_historia_final.
+3. Da doble clic en index.html.
+4. Mantén juntas las carpetas fotos y musica, además de index.html, style.css y script.js.
+
+Actualizaciones de esta versión:
+- Paleta azul, lila y cereza en tonos pastel más suaves para la vista.
+- Corazones y mariposas animados que flotan durante todo el recorrido.
+- Álbum de fotos individual, con una pequeña historia debajo de cada imagen.
+- Capítulos organizados con las fotografías que corresponden a cada mes: agosto (11, 2, 3 y 4), septiembre (5 y 6), octubre (8, 7 y 9), noviembre (1) y diciembre (collage).
+- Rompecabezas de 16 piezas usando el collage de recuerdos.
+- Laberinto nuevo de 15 x 15 casillas, generado de nuevo al reiniciar.
+- Cajita con 365 mensajes que se muestran uno por uno.
+- Se conservan las cinco canciones y el reproductor general.
+
+IMPORTANTE:
+Diciembre queda representado por el collage mientras llegan más fotografías de ese mes. La foto 10 (aventura-mariposas) se conserva en el álbum general como recuerdo adicional.
+
+
+ACTUALIZACION DE DICIEMBRE 2026
+- Rompecabezas de 16 piezas ajustado a la proporcion original del collage para que las piezas encajen sin huecos ni deformaciones.
+- Cajita con 365 mensajes de amor distintos; aparece uno nuevo en cada pulsacion y se recorren los 365 antes de volver a empezar.
+- Paleta renovada con cereza, vino, rosa intenso, lavanda y azul luminoso.

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172b55"><meta name="description" content="Una historia hecha con amor para Esther.">
+<title>Nuestra historia | Carlos & Esther</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky-glow"></div><div class="floating-hearts" id="floatingDecor" aria-hidden="true"></div>
+<audio id="audio" preload="metadata"></audio>
+
+<!-- PORTADA -->
+<section class="screen active cover" id="cover">
+  <div class="cover-center"><div class="tiny-star">✦</div><p class="eyebrow">UN REGALO PARA TI</p><h1>¿Estás preparada<br><em>para esta historia?</em></h1><button class="btn primary" onclick="go('letterIntro')">Estoy preparada <span>♡</span></button></div>
+</section>
+
+<!-- CARTA DE BIENVENIDA -->
+<section class="screen" id="letterIntro"><div class="paper-wrap"><p class="eyebrow">ANTES DE COMENZAR</p><div class="flower">✿</div><h2>Para mi niña bonita</h2>
+<p>Esther, hice este pequeño lugar pensando en ti, en nosotros y en todo lo bonito que hemos vivido. Quiero que al recorrerlo recuerdes que desde que llegaste a mi vida hay muchísimas cosas que tienen un significado diferente.</p>
+<p>Para mí no eres solamente mi novia. Eres esa persona con la que quiero compartir mis días, mis planes, mis risas y también esos momentos en los que no hacen falta muchas palabras. Eres mi tranquilidad, mi alegría y alguien a quien quiero cuidar muchísimo.</p>
+<p>Tal vez no siempre encuentre las palabras perfectas para explicarte lo que siento, pero cada detalle de esta página lleva un pedacito de mi corazón. Gracias por elegirme y por dejarme construir esta historia contigo.</p>
+<p class="sign">Con todo mi amor,<br><strong>Tu Carlos ♡</strong></p>
+<button class="btn primary" onclick="go('loveGate')">Te amo, presiona si también me amas ♡</button></div></section>
+
+<!-- DECLARACION / CONTADOR -->
+<section class="screen" id="loveGate"><div class="content narrow"><p class="eyebrow">TÚ Y YO</p><h2>Qué bonito coincidir contigo</h2><p class="lead">Y qué bonito que nuestra historia siga sumando momentos.</p>
+<div class="counter-card"><span class="eyebrow">DESDE EL 23 DE AGOSTO DE 2026</span><div class="counter" id="counter"><div><b id="days">0</b><small>días</small></div><div><b id="hours">00</b><small>horas</small></div><div><b id="minutes">00</b><small>minutos</small></div><div><b id="seconds">00</b><small>segundos</small></div></div><p class="counter-note">Cada segundo contigo es parte de mi recuerdo favorito. ♡</p></div>
+<div class="poem-card"><p class="eyebrow">UNAS PALABRAS PARA TI</p><h3>Labios de cereza</h3><p>Si mil poemas escribiera,<br>ninguno te describiría;<br>ni la luna más sincera<br>brilla como tú, vida mía.<br><br>Tus labios saben a cereza,<br>tu sonrisa es mi alegría;<br>y entre tanta belleza,<br>te elegiría cada día. ♡</p></div>
+<button class="btn primary" onclick="go('chapters')">Hasta el infinito y más allá ✦</button></div></section>
+
+<!-- MESES -->
+<section class="screen" id="chapters"><div class="content wide"><p class="eyebrow">CAPÍTULOS DE NOSOTROS</p><h2>Cinco meses, mil recuerdos</h2><p class="lead">Elige un mes para volver a vivir un pedacito de nuestra historia.</p>
+<div class="month-grid" id="monthGrid">
+<button class="month-tile" onclick="openMonth(0)"><span>01</span><b>Agosto</b><small>Donde comenzó todo</small></button>
+<button class="month-tile" onclick="openMonth(1)"><span>02</span><b>Septiembre</b><small>Aprendiendo a ser nosotros</small></button>
+<button class="month-tile" onclick="openMonth(2)"><span>03</span><b>Octubre</b><small>Más momentos juntos</small></button>
+<button class="month-tile" onclick="openMonth(3)"><span>04</span><b>Noviembre</b><small>Un amor que crece</small></button>
+<button class="month-tile" onclick="openMonth(4)"><span>05</span><b>Diciembre</b><small>Y todo lo que falta</small></button>
+</div>
+<div class="month-detail" id="monthDetail"><div class="month-photo" id="monthPhotos" aria-label="Fotografías del capítulo"></div><div class="month-copy"><p class="eyebrow" id="monthLabel">AGOSTO 2026</p><h3 id="monthTitle">El comienzo de nosotros</h3><p id="monthStory"></p><div class="song-inline"><span>♫</span><div><b id="monthSong">Labios de Cereza</b><small>La canción de este capítulo</small></div><button class="btn small" id="monthPlay" onclick="playMonthSong()">Escuchar ♡</button></div><div class="dedication" id="monthDedication"></div><div class="month-nav"><button class="btn ghost" onclick="previousMonth()">← Anterior</button><button class="btn primary" onclick="nextMonth()">Siguiente →</button></div></div></div>
+<button class="btn secondary" onclick="go('album')">Ver nuestro álbum de recuerdos ♡</button></div></section>
+
+<!-- ALBUM -->
+<section class="screen" id="album"><div class="content wide"><p class="eyebrow">NUESTRO ÁLBUM</p><h2>Un recuerdo a la vez</h2><p class="lead">Mira cada fotografía con calma. Cada una guarda un pedacito de nosotros.</p><div class="album-view"><button class="round" onclick="albumMove(-1)" aria-label="Foto anterior">‹</button><figure><img id="albumPhoto" src="fotos/selfie-juntos.webp" alt="Recuerdo de Carlos y Esther"><figcaption id="albumCaption">Un momento nuestro ♡</figcaption><p class="album-story" id="albumStory">Cada recuerdo tiene algo que contar.</p></figure><button class="round" onclick="albumMove(1)" aria-label="Foto siguiente">›</button></div><div class="album-count" id="albumCount">1 / 12</div><button class="btn primary" onclick="go('games')">Vamos a jugar ♡</button></div></section>
+
+<!-- JUEGOS -->
+<section class="screen" id="games"><div class="content wide"><p class="eyebrow">UN RATITO PARA DIVERTIRNOS</p><h2>Nuestros pequeños juegos</h2><div class="game-tabs"><button class="active" onclick="showGame('puzzle',this)">Rompecabezas</button><button onclick="showGame('quiz',this)">Quiz</button><button onclick="showGame('maze',this)">Laberinto</button><button onclick="showGame('messages',this)">Mensajitos</button></div>
+<div class="game-panel active" id="puzzle"><h3>Arma nuestro recuerdo</h3><p>Presiona dos piezas para intercambiarlas hasta completar la fotografía.</p><div id="puzzleBoard" class="puzzle-board"></div><p id="puzzleStatus" class="game-status">¡Tú puedes, mi niña! ♡</p><button class="btn small" onclick="newPuzzle()">Revolver piezas</button></div>
+<div class="game-panel" id="quiz"><h3>¿Cuánto recuerdas de nosotros?</h3><div id="quizArea"></div><p id="quizScore" class="game-status"></p><button class="btn small" onclick="startQuiz()">Volver a intentar</button></div>
+<div class="game-panel" id="maze"><h3>Encuentra el camino hasta mi corazón</h3><p>Guía el corazoncito hasta la estrella. Puedes usar las flechas.</p><div id="mazeBoard" class="maze-board"></div><div class="maze-controls"><button onclick="moveMaze(0,-1)">↑</button><div><button onclick="moveMaze(-1,0)">←</button><button onclick="moveMaze(0,1)">↓</button><button onclick="moveMaze(1,0)">→</button></div></div><p id="mazeStatus" class="game-status">El camino siempre nos encuentra. ♡</p><button class="btn small" onclick="resetMaze()">Reiniciar laberinto</button></div>
+<div class="game-panel" id="messages"><h3>Una cajita llena de amor</h3><p>Preparé 365 mensajitos, uno por cada día del año. Cada vez que abras la cajita descubrirás uno nuevo. ♡</p><div class="gift-box">♡</div><div id="sweetMessage" class="sweet-message">Aquí guardé 365 razones y formas de recordarte cuánto te amo.</div><div class="message-count" id="messageCount">0 / 365 mensajitos descubiertos</div><button class="btn primary" onclick="openMessage()">Abrir un mensajito ♡</button></div>
+<button class="btn secondary" onclick="go('finalLetter')">Tengo una última cosa para ti…</button></div></section>
+
+<!-- CARTA FINAL -->
+<section class="screen" id="finalLetter"><div class="paper-wrap final-paper"><p class="eyebrow">MI ÚLTIMO CAPÍTULO… POR AHORA</p><div class="flower">♡</div><h2>Mi niña, mi lugar bonito</h2><p>Esther:</p><p>Si llegaste hasta aquí, quiero que sepas que cada parte de esta página la pensé con muchísimo cariño. Quise guardar en un solo lugar canciones, fotografías, juegos y palabras que me recuerdan a ti y a todo lo que hemos vivido.</p><p>Gracias por estos meses, por cada abrazo, cada beso, cada risa, cada conversación y por todos esos momentos sencillos que contigo se vuelven especiales. Me encanta verte feliz, escucharte, acompañarte y saber que puedo compartir mi vida contigo.</p><p>No sé exactamente qué nos espera más adelante, pero sí sé que quiero seguir construyendo recuerdos a tu lado. Quiero más fotografías, más canciones que se vuelvan nuestras, más aventuras, más abrazos y muchos capítulos que todavía no hemos escrito.</p><p>Ojalá nunca dudes de lo importante que eres para mí. Eres mi niña bonita, mi princesa y una de las razones por las que sonrío sin darme cuenta. Te amo muchísimo, y si pudiera volver al día en que comenzó todo, volvería a elegirte.</p><p class="sign">Hasta el infinito y más allá.<br><strong>Tu Carlos ♡</strong></p><div class="final-heart">C <span>♥</span> E</div><p class="last-line">Nuestra historia apenas comienza.</p><button class="btn primary" onclick="go('cover')">Volver a vivir nuestra historia ↺</button></div></section>
+
+<!-- REPRODUCTOR PERSISTENTE -->
+<div class="music-player" id="musicPlayer"><div class="music-meta"><span class="playing-dot"></span><div><b>Música reproduciendo</b><small id="nowPlaying">Elige nuestra canción</small></div></div><div class="player-controls"><button onclick="previousTrack()" aria-label="Canción anterior">|◀</button><button class="play-btn" id="playPause" onclick="togglePlay()" aria-label="Reproducir o pausar">▶</button><button onclick="nextTrack()" aria-label="Siguiente canción">▶|</button></div><select id="playlist" aria-label="Elegir canción" onchange="selectTrack(this.value)"><option value="0">Labios de Cereza</option><option value="1">Labios de Cereza 3</option><option value="2">Mi Vicio 2</option><option value="3">Sobran Motivos</option><option value="4">Tus Ojos Café</option></select><div class="progress-wrap"><span id="currentTime">0:00</span><input id="progress" type="range" min="0" max="100" value="0"><span id="duration">0:00</span></div></div>
+<script src="script.js"></script>
+</body></html>
